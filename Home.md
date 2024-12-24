@@ -6,7 +6,7 @@
 - Технічне Завдання, 
 - Технічна Специфікація,
 - Вимоги.
-Інформація буде зібрана у вигляду Вікіпедії, в тексті, зі зображеннями (ілюстраціямі екранів та базовими СісЕмЕль схемами).
+Інформація буде зібрана у вигляду Вікіпедії, в тексті, зі зображеннями (ілюстраціямі екранів та SysML діаграмами).
 
 # Опис проекту.
 
@@ -20,7 +20,7 @@
 ### 1б. Ad Axiom, На Осі.
 Другою частиною буде опис На Осі - одиночної або кооперативної гри.
 
-# Usable Templates
+# Usable Templates.
 - [Documenting your project with wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 - [Writing for GitHub Docs](https://docs.github.com/en/contributing/writing-for-github-docs): [Article Templates](https://docs.github.com/en/contributing/writing-for-github-docs/templates)
 - [Wiki Project MD Template](https://github.com/shekhargulati/project-wiki-template)
