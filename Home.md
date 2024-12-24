@@ -24,4 +24,4 @@
 - [Documenting your project with wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 - [Writing for GitHub Docs](https://docs.github.com/en/contributing/writing-for-github-docs): [Article Templates](https://docs.github.com/en/contributing/writing-for-github-docs/templates)
 - [Wiki Project MD Template](https://github.com/shekhargulati/project-wiki-template)
-- [ad](https://almanac.io): [How to Use Github as a Wiki: Examples & Templates](https://almanac.io/blog/github-wiki-examples-templates)
+- [_3rd party advertising_](https://almanac.io): [How to Use Github as a Wiki: Examples & Templates](https://almanac.io/blog/github-wiki-examples-templates)
